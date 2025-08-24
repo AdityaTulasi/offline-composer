@@ -1,0 +1,17 @@
+{
+    "name": "adity/offline",
+    "require": {
+        "monolog/monolog": "^3.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Adity\\Offline\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Adityatulasimani",
+            "email": "adityatulasimani85432@gmail.com"
+        }
+    ]
+}
